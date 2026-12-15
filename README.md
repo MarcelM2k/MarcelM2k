@@ -25,4 +25,27 @@
   &nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/197.gif" alt="Umbreon" width="80" />
   &nbsp;&nbsp;
-  <img src="
+  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/149.gif" alt="Dragonite" width="90" />
+</p>
+
+<br />
+
+### ❄️ Pokédex — Caught Tech
+
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-0284c7?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-0369a1?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-38bdf8?style=for-the-badge&logo=javascript&logoColor=0f172a" />
+  <img src="https://img.shields.io/badge/Python-1d4ed8?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-0ea5e9?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-2563eb?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+</p>
+
+<br />
+
+### 🧊 Trainer Card & Stats
+
+<p align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=marcelm2k&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38bdf8&icon_color=7dd3fc" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcelm2k&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38bdf8" />
+</p>

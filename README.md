@@ -30,8 +30,8 @@
 
 <!-- WAŻNE: Zamień słowo TWÓJ_NICK w dwóch miejscach poniżej na swój prawdziwy login z GitHuba -->
 <p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=TWÓJ_NICK&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TWÓJ_NICK&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=marcelm2k&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcelm2k&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 </p>
 
 <br />

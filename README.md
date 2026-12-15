@@ -42,6 +42,8 @@
 ### ❄️ Pokédex — Caught Tech
 
 <p align="left">
+  <img src="https://img.shields.io/badge/Swift-0369a1?style=for-the-badge&logo=swift&logoColor=white" />
+  <img src="https://img.shields.io/badge/SwiftUI-0284c7?style=for-the-badge&logo=swift&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-0284c7?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-0369a1?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-38bdf8?style=for-the-badge&logo=javascript&logoColor=0f172a" />

@@ -1,21 +1,31 @@
-<!-- Animowany nagłówek -->
+<!-- Nagłówek w stylu Pokéball / pixel art -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b5876,100:4e4376&height=200&section=header&text=Hello,%20World!&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Code.%20Learn.%20Repeat.&descAlignY=58&descSize=20" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:dc2626,50:1f2937,100:facc15&height=190&section=header&text=Gotta%20Code%20%27Em%20All!&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Trainer%20in%20Training%20%E2%9A%A1%20%7C%20Learning%20%26%20Leveling%20Up&descAlignY=60&descSize=18" width="100%" />
 </div>
 
 <br />
 
-<!-- Krótkie, estetyczne powitanie -->
+<!-- Animowany pasek statusu trenera -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=6E7681&center=true&vCenter=true&width=500&lines=Currently+learning+to+code+%F0%9F%92%BB;Building+projects+%26+breaking+things+%F0%9F%9B%A0%EF%B8%8F;Always+curious+about+new+tech+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=FACC15&center=true&vCenter=true&width=520&lines=Wild+BUG+appeared!+%F0%9F%90%9B;Trainer+used+GOOGLE+SEARCH!+%F0%9F%94%8D;It%27s+super+effective!+%E2%9A%A1;Leveling+up+coding+skills...+%F0%9F%8E%AE" alt="Pokemon Typing SVG" />
 </p>
 
 <br />
 
-### 🛠️ Tech Stack & Tools
+<!-- Sprite'y Pokémonów -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png" alt="Pikachu" width="90" />
+  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png" alt="Bulbasaur" width="90" />
+  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png" alt="Charmander" width="90" />
+  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png" alt="Squirtle" width="90" />
+  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/133.png" alt="Eevee" width="90" />
+</p>
+
+<br />
+
+### 🔴 Pokédex — Caught Tech
 
 <p align="left">
-  <!-- Usuń te, których nie używasz, lub napisz mi jakie dodać -->
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
@@ -26,17 +36,9 @@
 
 <br />
 
-### 📊 GitHub Activity
+### 📊 Trainer Card & Stats
 
-<!-- WAŻNE: Zamień słowo TWÓJ_NICK w dwóch miejscach poniżej na swój prawdziwy login z GitHuba -->
+<!-- WAŻNE: Podmień TWÓJ_NICK w dwóch miejscach na swój login z GitHuba -->
 <p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=marcelm2k&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcelm2k&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</p>
-
-<br />
-
-<!-- Animowana stopka -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4e4376,100:2b5876&height=100&section=footer" width="100%" />
-</div>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=TWÓJ_NICK&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" />
+  <img height="165em" src="

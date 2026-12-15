@@ -34,7 +34,7 @@
 
 * ❄️ Currently learning programming step by step and experimenting with new ideas.
 * 🛠️ Building small projects, breaking things, fixing bugs, and figuring out how stuff works under the hood.
-* ⚡ Big fan of Pokémon (especially **Eiscue** and the rest of the squad) and clean, cool-toned setups.
+* ⚡ Big fan of Pokémon (especially **Piplup** and the rest of the squad) and clean, cool-toned setups.
 * 📈 Every commit is a small XP boost on the way to leveling up.
 
 <br />
